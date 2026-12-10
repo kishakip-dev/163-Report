@@ -2,7 +2,7 @@
 Kisha Kiprop
 CSE 163
 This file is to test if salary_vs_cost creates a new column labeled 'ratio'
-and seven_number_summary correctly calculates the minimum, median, and mean 
+and seven_number_summary correctly calculates the minimum, median, and mean
 of the cost_yr column.
 '''
 
@@ -18,4 +18,3 @@ salary_summary = seven_number_summary(data, 'cost_yr')
 assert salary_summary['minimum'] == 5
 assert salary_summary['median'] == 11.0
 assert salary_summary['mean'] == 10.0
-
