@@ -1,9 +1,9 @@
 Download the following libraries:
-  plotly.express
-  pandas
-  matyplotlib
-  seaborn
-  numpy 
+  **plotly.express,
+  pandas,
+  matyplotlib,
+  seaborn,
+  numpy** 
 
 Download **data.xls** and **project_report_code.py**, which is the main coding file. Run the code as it is to create the graphs *"average_cost_per_year_by_county.png"* and *"family_affordability.png"*. 
 
